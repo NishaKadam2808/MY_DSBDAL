@@ -1,0 +1,13 @@
+sns.histplot(data=data, x="SepalLengthCm")
+sns.histplot(data=data, x="PetalLengthCm")
+sns.histplot(data=data, x="SepalWidthCm")
+sns.histplot(data=data, x="PetalWidthCm")
+
+sns.boxplot(x="SepalLengthCm", data=data)
+sns.boxplot(x="PetalLengthCm", data=data)
+sns.boxplot(x="SepalWidthCm", data=data)
+sns.boxplot(x="PetalWidthCm", data=data)
+
+
+sns.boxplot(x="PetalWidthCm", y="PetalLengthCm", data=data)
+sns.boxplot(x="SepalWidthCm", y="SepalLengthCm", data=data)

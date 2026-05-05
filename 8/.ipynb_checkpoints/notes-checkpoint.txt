@@ -1,0 +1,23 @@
+sns.distplot(dataset['fare'])
+sns.rugplot(dataset['fare'])
+
+sns.countplot(x='sex', data=dataset)
+
+sns.jointplot(x='age', y='fare', data=dataset)
+
+sns.barplot(x='sex', y='age', data=dataset)
+sns.boxplot(x='sex', y='age', data=dataset)
+sns.violinplot(x='sex', y='age', data=dataset)
+sns.stripplot(x='sex', y='age', data=dataset)
+sns.swarmplot(x='sex', y='age', data=dataset)
+
+sns.violinplot(x='sex', y='age', data=dataset)
+sns.swarmplot(x='sex', y='age', data=dataset, color='black')
+
+
+#Expt. No. 8 Part-2
+# histogram of fare
+titanic_hist = dataset.fare.plot.hist(bins = 40, color = 'grey')
+plt.xlabel('Fare (pounds, 1912 prices)')
+
+plt.show(titanic_hist)
